@@ -1,0 +1,7 @@
+{
+  "mode": "vn-selfhost",
+  "hosting_zone": "vps-cloud",
+  "contains_vn_pii": false,
+  "selfhost_artifact": "db/vn-selfhost/docker-compose.pg17.yml",
+  "rationale": "Public affiliate program registry; PG17+pgvector self-host compose prepared to replace Supabase Cloud."
+}

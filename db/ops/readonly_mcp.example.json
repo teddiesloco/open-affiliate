@@ -1,0 +1,18 @@
+{
+  "_note": "TeddyOS Dual-Access T7: NEVER paste real passwords into chat or git. Inject DSN via OS env / vault only.",
+  "mcpServers": {
+    "open-affiliate-db-readonly": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@bytebase/dbhub",
+        "--transport",
+        "stdio",
+        "--readonly"
+      ],
+      "env": {
+        "DSN": "${OPEN_AFFILIATE_AI_READONLY_DSN}"
+      }
+    }
+  }
+}
